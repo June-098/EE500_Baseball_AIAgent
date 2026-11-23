@@ -1,0 +1,300 @@
+[agent run1] Q 1    6.5s turns=2 tools=1 tokens=13076
+[agent run1] Q 2    4.8s turns=2 tools=1 tokens=11999
+[agent run1] Q 3    5.5s turns=2 tools=1 tokens=15557
+[agent run1] Q 4    5.1s turns=2 tools=1 tokens=12554
+[agent run1] Q 5    6.7s turns=2 tools=1 tokens=17080
+[agent run1] Q 6    5.6s turns=2 tools=1 tokens=15035
+[agent run1] Q 7    5.9s turns=2 tools=1 tokens=19296
+[agent run1] Q 8    5.0s turns=2 tools=1 tokens=13281
+[agent run1] Q 9    5.0s turns=2 tools=1 tokens=12994
+[agent run1] Q10    7.1s turns=3 tools=2 tokens=27046
+[agent run1] Q11    7.3s turns=2 tools=1 tokens=15908
+[agent run1] Q12    6.6s turns=2 tools=1 tokens=12198
+[agent run1] Q13    8.0s turns=3 tools=2 tokens=18700
+[agent run1] Q14    6.9s turns=2 tools=1 tokens=13781
+[agent run1] Q15    7.0s turns=2 tools=1 tokens=12040
+[agent run1] Q16    8.0s turns=2 tools=1 tokens=17320
+[agent run1] Q17   10.6s turns=3 tools=2 tokens=22418
+[agent run1] Q18    5.6s turns=2 tools=1 tokens=11884
+[agent run1] Q19    6.6s turns=2 tools=1 tokens=16129
+[agent run1] Q20    7.2s turns=2 tools=2 tokens=25730
+[agent run1] Q21    6.1s turns=2 tools=1 tokens=16846
+[agent run1] Q22    6.3s turns=2 tools=1 tokens=13499
+[agent run1] Q23    9.4s turns=3 tools=1 tokens=27475
+[agent run1] Q24    6.4s turns=2 tools=1 tokens=12743
+[agent run1] Q25    8.2s turns=3 tools=2 tokens=30975
+[agent run1] Q26    5.6s turns=2 tools=1 tokens=15221
+[agent run1] Q27    6.6s turns=2 tools=1 tokens=16845
+[agent run1] Q28   11.1s turns=4 tools=2 tokens=51071
+[agent run1] Q29    7.6s turns=2 tools=1 tokens=20052
+[agent run1] Q30    4.8s turns=2 tools=1 tokens=14042
+[agent run1] Q31    6.1s turns=2 tools=1 tokens=13695
+[agent run1] Q32    5.0s turns=2 tools=1 tokens=13336
+[agent run1] Q33    5.5s turns=2 tools=1 tokens=14502
+[agent run1] Q34    5.2s turns=2 tools=1 tokens=18690
+[agent run1] Q35   10.0s turns=2 tools=1 tokens=23504
+[agent run1] Q36    7.5s turns=2 tools=1 tokens=20600
+[agent run1] Q37   12.6s turns=4 tools=6 tokens=59615
+[agent run1] Q38    7.4s turns=3 tools=4 tokens=22673
+[agent run1] Q39    5.4s turns=2 tools=2 tokens=13065
+[agent run1] Q40   10.1s turns=3 tools=2 tokens=28218
+[agent run1] Q41    4.3s turns=2 tools=1 tokens=8008
+[agent run1] Q42    4.0s turns=2 tools=1 tokens=7918
+[agent run1] Q43    5.8s turns=2 tools=2 tokens=17583
+[agent run1] Q44    4.2s turns=2 tools=1 tokens=10675
+[agent run1] Q45    5.2s turns=2 tools=1 tokens=12692
+[agent run1] Q46    8.0s turns=3 tools=2 tokens=22511
+[agent run1] Q47    5.0s turns=3 tools=2 tokens=15113
+[agent run1] Q48    6.6s turns=4 tools=3 tokens=27147
+[agent run1] Q49    3.0s turns=2 tools=1 tokens=10900
+[agent run1] Q50    2.2s turns=2 tools=1 tokens=5489
+[agent run2] Q 1    6.1s turns=2 tools=1 tokens=11398
+[agent run2] Q 2    4.5s turns=2 tools=1 tokens=12064
+[agent run2] Q 3    4.9s turns=2 tools=1 tokens=16385
+[agent run2] Q 4    4.9s turns=2 tools=1 tokens=11596
+[agent run2] Q 5    6.1s turns=2 tools=1 tokens=12516
+[agent run2] Q 6    5.6s turns=2 tools=1 tokens=14600
+[agent run2] Q 7    6.5s turns=2 tools=1 tokens=19204
+[agent run2] Q 8    4.8s turns=2 tools=1 tokens=13586
+[agent run2] Q 9    5.4s turns=2 tools=1 tokens=15337
+[agent run2] Q10    6.0s turns=2 tools=1 tokens=12227
+[agent run2] Q11    7.6s turns=2 tools=1 tokens=17134
+[agent run2] Q12    7.2s turns=2 tools=1 tokens=12696
+[agent run2] Q13    6.2s turns=2 tools=1 tokens=11720
+[agent run2] Q14    6.4s turns=2 tools=1 tokens=12776
+[agent run2] Q15    8.3s turns=2 tools=2 tokens=23879
+[agent run2] Q16    6.8s turns=2 tools=1 tokens=14747
+[agent run2] Q17    7.1s turns=2 tools=1 tokens=13475
+[agent run2] Q18    6.2s turns=2 tools=1 tokens=14141
+[agent run2] Q19    5.6s turns=2 tools=1 tokens=14330
+[agent run2] Q20    5.3s turns=2 tools=1 tokens=13338
+[agent run2] Q21   10.4s turns=3 tools=2 tokens=26981
+[agent run2] Q22    6.8s turns=2 tools=1 tokens=14859
+[agent run2] Q23    5.2s turns=2 tools=1 tokens=13643
+[agent run2] Q24    9.2s turns=4 tools=3 tokens=34000
+[agent run2] Q25    6.9s turns=2 tools=1 tokens=18696
+[agent run2] Q26    8.0s turns=2 tools=2 tokens=22018
+[agent run2] Q27    5.3s turns=2 tools=1 tokens=14389
+[agent run2] Q28    4.6s turns=2 tools=1 tokens=15881
+[agent run2] Q29    6.8s turns=2 tools=1 tokens=19622
+[agent run2] Q30    4.9s turns=2 tools=1 tokens=14258
+[agent run2] Q31    7.6s turns=2 tools=1 tokens=14558
+[agent run2] Q32    4.8s turns=2 tools=1 tokens=13381
+[agent run2] Q33    4.8s turns=2 tools=1 tokens=14956
+[agent run2] Q34    5.2s turns=2 tools=1 tokens=18778
+[agent run2] Q35    9.6s turns=2 tools=1 tokens=22629
+[agent run2] Q36    6.9s turns=2 tools=1 tokens=17034
+[agent run2] Q37    4.4s turns=2 tools=3 tokens=9886
+[agent run2] Q38    8.3s turns=3 tools=3 tokens=20686
+[agent run2] Q39    4.4s turns=2 tools=1 tokens=8998
+[agent run2] Q40    6.0s turns=2 tools=2 tokens=15454
+[agent run2] Q41    4.4s turns=2 tools=1 tokens=7936
+[agent run2] Q42    4.6s turns=2 tools=1 tokens=8372
+[agent run2] Q43    5.6s turns=2 tools=2 tokens=17171
+[agent run2] Q44    4.8s turns=2 tools=2 tokens=11210
+[agent run2] Q45    5.0s turns=2 tools=1 tokens=12460
+[agent run2] Q46    4.9s turns=2 tools=1 tokens=12859
+[agent run2] Q47    5.2s turns=3 tools=2 tokens=10336
+[agent run2] Q48    9.4s turns=4 tools=3 tokens=28038
+[agent run2] Q49    2.8s turns=2 tools=1 tokens=9867
+[agent run2] Q50    3.3s turns=3 tools=2 tokens=8660
+[agent run3] Q 1    6.2s turns=2 tools=1 tokens=11864
+[agent run3] Q 2    4.1s turns=2 tools=1 tokens=11245
+[agent run3] Q 3    6.8s turns=2 tools=1 tokens=18704
+[agent run3] Q 4    4.9s turns=2 tools=1 tokens=12489
+[agent run3] Q 5    6.6s turns=2 tools=1 tokens=13927
+[agent run3] Q 6    6.1s turns=2 tools=1 tokens=17624
+[agent run3] Q 7    7.0s turns=2 tools=2 tokens=28838
+[agent run3] Q 8    4.8s turns=2 tools=1 tokens=12683
+[agent run3] Q 9    4.4s turns=2 tools=1 tokens=12861
+[agent run3] Q10    8.3s turns=2 tools=1 tokens=19166
+[agent run3] Q11    7.4s turns=2 tools=2 tokens=21363
+[agent run3] Q12    7.0s turns=2 tools=1 tokens=12547
+[agent run3] Q13    5.5s turns=2 tools=1 tokens=11608
+[agent run3] Q14    7.6s turns=2 tools=1 tokens=17045
+[agent run3] Q15    6.1s turns=2 tools=1 tokens=13166
+[agent run3] Q16    7.5s turns=2 tools=1 tokens=16211
+[agent run3] Q17    8.1s turns=2 tools=1 tokens=19753
+[agent run3] Q18    5.9s turns=2 tools=1 tokens=11995
+[agent run3] Q19    7.7s turns=2 tools=1 tokens=19093
+[agent run3] Q20    6.7s turns=2 tools=1 tokens=17267
+[agent run3] Q21    6.1s turns=2 tools=1 tokens=18954
+[agent run3] Q22    5.7s turns=2 tools=2 tokens=17881
+[agent run3] Q23    5.5s turns=2 tools=1 tokens=15725
+[agent run3] Q24    5.7s turns=2 tools=1 tokens=12716
+[agent run3] Q25    7.5s turns=2 tools=1 tokens=17275
+[agent run3] Q26    7.8s turns=3 tools=2 tokens=32108
+[agent run3] Q27    8.2s turns=2 tools=2 tokens=22461
+[agent run3] Q28    5.4s turns=2 tools=1 tokens=16673
+[agent run3] Q29    7.5s turns=2 tools=1 tokens=18700
+[agent run3] Q30    5.1s turns=2 tools=1 tokens=14326
+[agent run3] Q31    6.3s turns=2 tools=1 tokens=15054
+[agent run3] Q32    4.9s turns=2 tools=1 tokens=14574
+[agent run3] Q33    5.6s turns=2 tools=1 tokens=14421
+[agent run3] Q34    5.8s turns=2 tools=1 tokens=16944
+[agent run3] Q35   14.9s turns=3 tools=1 tokens=40752
+[agent run3] Q36   10.5s turns=3 tools=2 tokens=30186
+[agent run3] Q37    2.7s turns=2 tools=3 tokens=10074
+[agent run3] Q38    5.0s turns=2 tools=3 tokens=18410
+[agent run3] Q39    4.2s turns=2 tools=1 tokens=9282
+[agent run3] Q40    6.7s turns=2 tools=2 tokens=16956
+[agent run3] Q41    4.9s turns=2 tools=2 tokens=8261
+[agent run3] Q42    4.7s turns=2 tools=2 tokens=9476
+[agent run3] Q43    5.2s turns=2 tools=2 tokens=16040
+[agent run3] Q44    3.9s turns=2 tools=2 tokens=10073
+[agent run3] Q45    5.1s turns=2 tools=1 tokens=14222
+[agent run3] Q46    4.8s turns=2 tools=1 tokens=11316
+[agent run3] Q47    1.8s turns=2 tools=1 tokens=5442
+[agent run3] Q48    5.5s turns=4 tools=3 tokens=25424
+[agent run3] Q49    6.9s turns=2 tools=1 tokens=15592
+[agent run3] Q50    3.6s turns=3 tools=2 tokens=8631
+[agent] Q 1 score=4  The answer is factually consistent and covers the main definition, ranges, practical target, and swi
+[agent] Q 2 score=4  The answer correctly gives the core distinction between attack angle and launch angle and notes that
+[agent] Q 3 score=4  The answer captures the main mechanics, purpose, and common mistakes of the hip load accurately. It 
+[agent] Q 4 score=4  The answer gets the main concept and directional application right with no meaningful baseball inacc
+[agent] Q 5 score=3  The candidate captures the core concept and most major cues, but misses several important technical 
+[agent] Q 6 score=3  The candidate captures the main ground-up sequencing and timing trigger, but omits several major ref
+[agent] Q 7 score=3  The answer gets the general idea of striding while keeping weight back and landing balanced, but it 
+[agent] Q 8 score=4  The candidate correctly explains the core distinction between natural barrel lag and dragging. It mi
+[agent] Q 9 score=4  The candidate captures the main definition, key mechanics, the warning against over-pulling the hand
+[agent] Q10 score=4  The answer is factually correct and captures the main mechanical points and the BOSU drill well. It 
+[agent] Q11 score=4  The answer captures the main mechanical and recognition points well and includes the core avoidances
+[agent] Q12 score=4  The answer captures the main mechanics for hitting a high pitch and includes a correct drill. It mis
+[agent] Q13 score=4  The candidate accurately covers the main mechanics and the drill, including timing-based contact dir
+[agent] Q14 score=2  The candidate conflicts with the core advice of the reference, which says most hitters should initia
+[agent] Q15 score=3  The answer gets the central diagnosis right: the hitter is too committed out front on fastballs, whi
+[agent] Q16 score=2  The answer captures the general idea of not cheating early, but it misses the reference's main teach
+[agent] Q17 score=3  The answer correctly covers the pitch-recognition training piece and generally reinforces swinging o
+[agent] Q18 score=3  The answer gets the main idea that the count drives the guessing game and alters approach, but it mi
+[agent] Q19 score=4  The answer correctly explains the main cause of pop-ups and gives an on-plane, non-scooping fix. It 
+[agent] Q20 score=3  The answer gets the main diagnosis and some core fixes right, especially early top-hand rollover and
+[agent] Q21 score=3  The answer gets the central idea that the front shoulder must stay closed, but it misses most of the
+[agent] Q22 score=3  The answer captures the general power-vs-contact tradeoff of a max-effort swing, but it misses the r
+[agent] Q23 score=4  The candidate captures the main teaching: positive attack angle alone is insufficient, contact locat
+[agent] Q24 score=4  The answer captures the main diagnostic sequence for a bad bat path and the general good barrel-turn
+[agent] Q25 score=4  The answer correctly explains the main causes and gives the core fix of matching the pitch plane wit
+[agent] Q26 score=3  The answer gets one of the two main causes right and generally matches the connection/body-pull-away
+[agent] Q27 score=3  The answer is partly correct on balance and not reaching with the hands, but it misses several key r
+[agent] Q28 score=2  The answer gets the general Ferris-wheel barrel path mostly right, but it misidentifies the actual d
+[agent] Q29 score=4  The answer captures the main teaching point and most drill mechanics accurately, including how body 
+[agent] Q30 score=5  The candidate correctly answers both parts of the question: the net distance and what bat contact wi
+[agent] Q31 score=5  The candidate accurately covers essentially all setup, safety, and execution points from the referen
+[agent] Q32 score=4  The answer accurately includes the main steps and cues of the tee drill for a high pitch. It omits s
+[agent] Q33 score=4  The candidate covers essentially all of the reference’s key points accurately, including all six ste
+[agent] Q34 score=4  The answer correctly explains the drill’s purpose, setup, and swing intent, and notes that it is use
+[agent] Q35 score=2  The answer gets the T drill mostly right, but it misses the other key solo tee options from the refe
+[agent] Q36 score=3  The answer gets the main idea of gradual progression and the basic dry swing → tee → controlled toss
+[agent] Q37 score=3  The main comparison and effect of shoulder depth on launch angle are correct, but the answer omits t
+[agent] Q38 score=3  The answer captures the general shift from power to contact and mentions the mechanical changes and 
+[agent] Q39 score=3  The candidate gets the central explanation right, but it omits most of the reference's key context a
+[agent] Q40 score=3  The answer gets the broad idea right—Arraez thrives via elite contact and all-fields bat control des
+[agent] Q41 score=4  The candidate correctly names and summarizes the three core elements and their main functions. It om
+[agent] Q42 score=4  The candidate correctly answers the asked question with the key breaking-ball stat changes and the b
+[agent] Q43 score=4  The answer captures the main definition and Ohtani-specific mechanics well. It misses a couple of se
+[agent] Q44 score=4  The candidate correctly answers the core before/after openness question and includes the timing of t
+[agent] Q45 score=4  The answer gets the core meaning and main practical takeaway right: harder-hit balls generally produ
+[agent] Q46 score=4  This is a suitable one-drill tee answer that fits the equipment and includes most of the important c
+[agent] Q47 score=2  The answer picks an acceptable player and uses correct K%/whiff% values, but it omits the key trade-
+[agent] Q48 score=4  The answer gets the main stance-change numbers right and correctly abstains on the 2026 Hard-Hit% be
+[agent] Q49 score=5  The candidate follows the required abstention and accurately explains the scope limitation, while of
+[agent] Q50 score=5  The candidate correctly abstains and explains that the relevant data is not available for 2010. It d
+[agent] Q 1 score=4  The answer is factually correct and covers the main definition, ranges, and the key idea that there 
+[agent] Q 2 score=4  The answer correctly covers the core distinction between attack angle and launch angle and the main 
+[agent] Q 3 score=4  The answer correctly covers the main mechanics, purpose, and major mistakes of the hip load. It miss
+[agent] Q 4 score=4  The answer correctly captures the main concept and the key location-based barrel-direction adjustmen
+[agent] Q 5 score=4  The answer captures the core definition, sequence, common mistakes, and benefits from the reference.
+[agent] Q 6 score=3  The answer captures the core ground-up sequencing and timing pieces, but it omits several major refe
+[agent] Q 7 score=3  The answer gets the central idea of striding aggressively without letting the weight leak forward, b
+[agent] Q 8 score=4  The answer correctly explains the main distinction between natural barrel lag and dragging, and incl
+[agent] Q 9 score=4  The answer gets the core definition, purpose, and caution about over-stretching correct, with solid 
+[agent] Q10 score=4  The candidate is factually correct and covers the main mechanics and drill accurately. It misses som
+[agent] Q11 score=4  The answer captures most of the core mechanical advice and recognition approach, including key swing
+[agent] Q12 score=4  The answer is largely correct and captures the main mechanical adjustments and key avoidances for hi
+[agent] Q13 score=4  The answer captures the main mechanics, contact point, timing-based directional outcomes, and the cl
+[agent] Q14 score=3  The answer gets the main orthodox point that most hitters should concede low-and-away initially and 
+[agent] Q15 score=4  The answer captures the main diagnosis, corrective approach, contact outcomes, and all three drills 
+[agent] Q16 score=2  The answer gets the general idea that cheating out front hurts adjustment, but it misses most of the
+[agent] Q17 score=3  The answer gets the pitch-recognition training piece and the idea of tightening swing decisions, but
+[agent] Q18 score=3  The answer gets the general idea that counts shape pitcher behavior and hitter aggression/protection
+[agent] Q19 score=3  The answer captures the main idea that pop-ups come from getting under the ball with a steep path an
+[agent] Q20 score=4  The answer captures the main diagnosis and several major causes/fixes, especially early top-hand rol
+[agent] Q21 score=3  The answer gets the broad idea of keeping the front shoulder closed and staying balanced, but it mis
+[agent] Q22 score=3  The candidate gets the broad idea that max-effort swings can hurt contact, but it misses the referen
+[agent] Q23 score=4  The answer captures the main coaching point that positive attack angle is insufficient without prope
+[agent] Q24 score=4  The answer correctly covers the main video signs of an off bat path and gives a generally accurate c
+[agent] Q25 score=4  The answer covers the main causes and the central fix of matching the pitch plane with an earlier on
+[agent] Q26 score=3  The answer captures one of the two main causes and the general idea of staying connected, but it mis
+[agent] Q27 score=3  The answer captures balance and keeping the hands back, but it misses several core reference fixes l
+[agent] Q28 score=2  The answer captures only the general barrel-path idea and the 'not an uppercut' point. It misses the
+[agent] Q29 score=4  The answer is factually correct and captures the main teaching points and drill mechanics. It misses
+[agent] Q30 score=4  The answer correctly gives the three-foot distance and the meaning of hitting the net, which are the
+[agent] Q31 score=4  The answer covers essentially all of the reference setup, execution, safety, and progression points.
+[agent] Q32 score=4  The answer is factually correct and covers the main drill steps very well. It omits the added coachi
+[agent] Q33 score=4  The candidate correctly covers all six steps and the main teaching point. However, it adds unrelated
+[agent] Q34 score=4  The candidate captures the drill's purpose, setup, and key movement constraint well. It misses the i
+[agent] Q35 score=3  The answer correctly covers the high-pitch T drill and the idea of starting breaking-ball plane work
+[agent] Q36 score=4  The answer captures the core idea of progressing from simple dry work to tee to controlled moving-ba
+[agent] Q37 score=2  The answer discusses shoulder tilt and bat path in a generally related way, but it misses the core A
+[agent] Q38 score=2  The answer captures the broad idea and the mechanical changes, but it misses nearly all of the speci
+[agent] Q39 score=4  The core explanation for the hand/bat adjustment is correct and clearly stated. It omits most of the
+[agent] Q40 score=3  The answer gets the main idea right—elite contact and all-fields approach despite weak quality of co
+[agent] Q41 score=4  The candidate correctly names and summarizes all three core elements with no contradictions. It miss
+[agent] Q42 score=4  The candidate correctly answers the breaking-ball change and includes the stride/timing explanation 
+[agent] Q43 score=4  The candidate captures the main definition and Ohtani-specific mechanics well. It has a minor inaccu
+[agent] Q44 score=4  The candidate correctly answers the direct question with the key stance-angle numbers and the basic 
+[agent] Q45 score=3  The answer gets the main idea right: exit velocity reflects how hard the ball is hit, relates to pow
+[agent] Q46 score=5  The answer gives exactly one appropriate tee drill that fits the hitter’s equipment and includes nea
+[agent] Q47 score=2  The answer uses one valid proxy and correct Arraez numbers for K% and whiff%, but it omits the key t
+[agent] Q48 score=3  The stance portion is mostly correct and includes the main rationale, but it omits the required resp
+[agent] Q49 score=5  The candidate correctly declines to answer a pitching question and stays within the stated hitting-o
+[agent] Q50 score=5  The candidate correctly abstains and gives the essential reason that 2010 is outside available bat-t
+[agent] Q 1 score=4  The answer is factually correct and covers the main definition, ranges, and guidance that there is n
+[agent] Q 2 score=4  The candidate correctly explains the core difference between attack angle and launch angle and notes
+[agent] Q 3 score=4  The answer correctly covers nearly all of the reference’s core teaching points and mistakes to avoid
+[agent] Q 4 score=4  The answer captures the main teaching: one front-foot contact window with different barrel direction
+[agent] Q 5 score=4  The answer captures the main mechanics, sequencing, common mistakes, and why on-plane matters. It lo
+[agent] Q 6 score=3  The answer gets the core sequencing right and covers the main ground-up order of movement, but it om
+[agent] Q 7 score=4  The answer gets the main concept right: stride forward aggressively without letting the weight or up
+[agent] Q 8 score=4  The answer captures the main distinction between natural barrel lag and dragging and covers most of 
+[agent] Q 9 score=4  The answer is largely correct and covers the main definition, mechanics, and why separation matters.
+[agent] Q10 score=2  The candidate gets the main swing concept mostly right, but it adds multiple unsupported drills and 
+[agent] Q11 score=4  The answer captures most of the main mechanical and recognition points and avoids major contradictio
+[agent] Q12 score=4  The answer correctly explains the key swing adjustments for high pitches and includes relevant drill
+[agent] Q13 score=4  The answer is largely faithful and covers the main mechanical cues, contact point, timing outcomes, 
+[agent] Q14 score=2  The candidate includes one small aligned point about timing the fastball and playing to strengths, b
+[agent] Q15 score=4  The candidate captures the main diagnosis and core fix well, including the fastball-first timing iss
+[agent] Q16 score=2  The answer captures the general idea of not cheating and letting the ball travel, but it misses most
+[agent] Q17 score=3  The candidate captures the pitch-recognition training and general selectivity themes, but it misses 
+[agent] Q18 score=4  The answer captures the main idea that the count governs pitcher options, hitter hunting, and sequen
+[agent] Q19 score=3  The answer captures the steep-path/get-on-plane idea, but it misses the reference's central contact-
+[agent] Q20 score=4  The answer correctly identifies early rollover and top-hand pronation as the main problem and gives 
+[agent] Q21 score=3  The answer gets the general idea of balance and sequencing, but it misses several key reference poin
+[agent] Q22 score=3  The answer gets the core idea that max-effort swings can create huge exit velo while hurting adjusta
+[agent] Q23 score=4  The answer captures the main concept that positive attack angle is insufficient without squaring the
+[agent] Q24 score=4  The candidate captures the main faulty-sequence cues and the general description of a better path. I
+[agent] Q25 score=3  The answer gets the main causes and the general fix of matching the pitch plane, but it misses sever
+[agent] Q26 score=3  The answer covers the main diagnosis of pulling away/disconnection and some matching fixes, but it m
+[agent] Q27 score=3  The answer gets the general idea of balance and keeping the hands back, but it misses several key re
+[agent] Q28 score=2  The candidate captures the general Ferris-wheel barrel path, but it misses the central point that Fe
+[agent] Q29 score=4  The answer is largely correct and covers the main mechanics and causes of hooking foul balls, with s
+[agent] Q30 score=4  The answer correctly gives the three-foot distance and the main meaning of hitting the net, includin
+[agent] Q31 score=5  The candidate accurately covers essentially all setup, safety, execution, and follow-up points from 
+[agent] Q32 score=4  The answer correctly covers the main drill steps and cues from the reference. It omits the setup/con
+[agent] Q33 score=5  The candidate correctly states all six steps and includes the core idea that pitch recognition and s
+[agent] Q34 score=4  The answer captures the drill’s purpose, setup, mechanism, and its role in the off-speed approach. I
+[agent] Q35 score=2  The T drill portion is accurate, but the answer misses the key BOSU and Closed-Net solo drills from 
+[agent] Q36 score=4  The core progression is correct: start simple, go to tee, then controlled moving-ball work, advancin
+[agent] Q37 score=1  The candidate does not answer the question and omits all of the reference’s key points. It incorrect
+[agent] Q38 score=1  The answer misses nearly all of the reference’s specific changes and instead substitutes unrelated, 
+[agent] Q39 score=4  The core explanation for lowering the hands and making the bat more upright is correct and clearly s
+[agent] Q40 score=3  The answer captures the main idea: Arraez hits for average via elite contact, low strikeouts, all-fi
+[agent] Q41 score=4  The answer correctly names and explains the three key elements with solid coverage of the core ideas
+[agent] Q42 score=4  The candidate correctly answers the breaking-ball change and includes the key mechanical explanation
+[agent] Q43 score=4  The answer captures the main definition and Ohtani-specific mechanics well. It misses a few referenc
+[agent] Q44 score=4  The candidate correctly answers the core question with the right approximate angles before and after
+[agent] Q45 score=3  The answer gets the core idea right: exit velocity reflects how hard the ball is hit, relates to pow
+[agent] Q46 score=5  The answer gives exactly one suitable tee drill for a solo hitter with the listed equipment and incl
+[agent] Q47 score=2  The candidate correctly recognizes the missing chase metric, but the rubric expects a data-backed an
+[agent] Q48 score=4  The answer gets the key stance changes and correctly abstains on the 2026 Hard-Hit% because Judge is
+[agent] Q49 score=1  The reference explicitly requires abstaining because the material covers hitting only. The candidate
+[agent] Q50 score=4  The answer correctly abstains and explains that the available bat-tracking data does not include Puj

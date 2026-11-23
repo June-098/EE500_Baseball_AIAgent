@@ -1,0 +1,36 @@
+{
+  "provider": "Baseball Savant (Statcast)",
+  "downloaded": "2026-11-17",
+  "season": 2026,
+  "game_type": "Regular season",
+  "population": "batters meeting Savant's qualified competitive-swing minimum",
+  "player_count": 209,
+  "columns": {
+    "avg_bat_speed": {
+      "unit": "mph",
+      "from": "Bat Tracking leaderboard avg_bat_speed"
+    },
+    "swing_length": {
+      "unit": "ft",
+      "from": "Bat Tracking leaderboard swing_length"
+    },
+    "attack_angle": {
+      "unit": "degrees",
+      "from": "Swing Path / Attack Angle leaderboard attack_angle"
+    },
+    "swing_tilt": {
+      "unit": "degrees",
+      "from": "Swing Path / Attack Angle leaderboard swing_tilt"
+    },
+    "competitive_swings": {
+      "unit": "swings",
+      "from": "competitive swings (identical in both leaderboards)"
+    }
+  },
+  "urls": {
+    "bat_tracking": "https://baseballsavant.mlb.com/leaderboard/bat-tracking?type=batter&gameType=Regular&minSwings=q&dateStart=2026-03-01&dateEnd=2026-11-30",
+    "swing_path": "https://baseballsavant.mlb.com/leaderboard/bat-tracking/swing-path-attack-angle?type=batter&gameType=Regular&minSwings=q&seasonStart=2026&seasonEnd=2026",
+    "player_page": "https://baseballsavant.mlb.com/savant-player/{player_id}"
+  },
+  "checks": "Both leaderboards list the same 209 player IDs with identical names, avg_bat_speed and competitive swing counts."
+}

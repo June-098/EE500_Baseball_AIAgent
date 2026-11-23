@@ -1,0 +1,416 @@
+[agent] Q  3    4.9s turns=2 tools=1 tokens=9441
+[agent] Q  4    4.3s turns=2 tools=1 tokens=9256
+[agent] Q  5    5.7s turns=2 tools=1 tokens=13554
+[agent] Q  6   12.9s turns=4 tools=2 tokens=37031
+[agent] Q  7    5.1s turns=2 tools=1 tokens=9251
+[agent] Q  8    4.1s turns=2 tools=1 tokens=10578
+[agent] Q  9    5.6s turns=2 tools=1 tokens=10656
+[agent] Q 10    5.3s turns=2 tools=1 tokens=10135
+[agent] Q 11    7.0s turns=3 tools=2 tokens=16460
+[agent] Q 12    5.3s turns=2 tools=1 tokens=11254
+[agent] Q 13    4.8s turns=2 tools=1 tokens=9883
+[agent] Q 14    5.3s turns=2 tools=1 tokens=11572
+[agent] Q 15    6.3s turns=2 tools=1 tokens=14528
+[agent] Q 16    5.3s turns=2 tools=1 tokens=12394
+[agent] Q 17    5.0s turns=2 tools=1 tokens=12654
+[agent] Q 18    6.9s turns=2 tools=1 tokens=14550
+[agent] Q 19    5.6s turns=2 tools=1 tokens=13018
+[agent] Q 20    6.5s turns=2 tools=1 tokens=14779
+[agent] Q 21    6.4s turns=2 tools=1 tokens=10621
+[agent] Q 22    9.6s turns=3 tools=2 tokens=23647
+[agent] Q 23    5.5s turns=2 tools=1 tokens=10216
+[agent] Q 24    5.8s turns=2 tools=1 tokens=9551
+[agent] Q 25    5.0s turns=2 tools=1 tokens=9626
+[agent] Q 26    6.1s turns=2 tools=1 tokens=10646
+[agent] Q 27    5.6s turns=2 tools=1 tokens=13020
+[agent] Q 28    5.5s turns=2 tools=1 tokens=9247
+[agent] Q 29    8.7s turns=2 tools=1 tokens=15324
+[agent] Q 30    5.8s turns=2 tools=1 tokens=10728
+[agent] Q 31    4.9s turns=2 tools=1 tokens=10893
+[agent] Q 32    7.1s turns=2 tools=1 tokens=15096
+[agent] Q 33    5.6s turns=2 tools=1 tokens=12202
+[agent] Q 34    7.4s turns=2 tools=1 tokens=15902
+[agent] Q 35    5.0s turns=2 tools=1 tokens=9895
+[agent] Q 36    8.6s turns=3 tools=1 tokens=16559
+[agent] Q 37    9.4s turns=3 tools=2 tokens=23733
+[agent] Q 38    6.7s turns=2 tools=1 tokens=14042
+[agent] Q 39    4.7s turns=2 tools=1 tokens=11162
+[agent] Q 40    6.6s turns=2 tools=1 tokens=16844
+[agent] Q 41    5.5s turns=2 tools=1 tokens=10865
+[agent] Q 42    6.3s turns=2 tools=1 tokens=11354
+[agent] Q 43    5.3s turns=2 tools=1 tokens=10106
+[agent] Q 44   14.7s turns=4 tools=2 tokens=38794
+[agent] Q 45    7.9s turns=3 tools=2 tokens=18077
+[agent] Q 46    5.4s turns=2 tools=1 tokens=9594
+[agent] Q 47    5.2s turns=2 tools=1 tokens=8473
+[agent] Q 48    5.2s turns=2 tools=1 tokens=10256
+[agent] Q 49    5.9s turns=2 tools=1 tokens=12311
+[agent] Q 50    4.8s turns=2 tools=1 tokens=9912
+[agent] Q 51    4.8s turns=2 tools=1 tokens=11184
+[agent] Q 52    4.7s turns=2 tools=1 tokens=11178
+[agent] Q 53    7.9s turns=3 tools=2 tokens=16215
+[agent] Q 54    7.7s turns=3 tools=2 tokens=18305
+[agent] Q 55    5.4s turns=2 tools=1 tokens=9380
+[agent] Q 56    5.6s turns=2 tools=1 tokens=10328
+[agent] Q 57    6.9s turns=2 tools=1 tokens=12350
+[agent] Q 58    5.7s turns=2 tools=1 tokens=9940
+[agent] Q 59    4.7s turns=2 tools=1 tokens=8831
+[agent] Q 60    5.3s turns=2 tools=1 tokens=9386
+[agent] Q 61    5.7s turns=2 tools=1 tokens=12448
+[agent] Q 62    5.8s turns=2 tools=1 tokens=10499
+[agent] Q 63    5.6s turns=2 tools=1 tokens=11209
+[agent] Q 64    5.0s turns=2 tools=1 tokens=9257
+[agent] Q 65    6.2s turns=2 tools=1 tokens=12493
+[agent] Q 66    5.5s turns=2 tools=1 tokens=12169
+[agent] Q 67   11.9s turns=4 tools=6 tokens=30141
+[agent] Q 68    5.6s turns=2 tools=1 tokens=10221
+[agent] Q 69    6.0s turns=2 tools=1 tokens=10931
+[agent] Q 70    4.5s turns=2 tools=1 tokens=8991
+[agent] Q 71    5.5s turns=2 tools=1 tokens=10076
+[agent] Q 72    6.8s turns=2 tools=1 tokens=10923
+[agent] Q 73    5.4s turns=2 tools=1 tokens=11625
+[agent] Q 74    4.7s turns=2 tools=1 tokens=8882
+[agent] Q 75    4.9s turns=2 tools=1 tokens=8788
+[agent] Q 76    5.2s turns=2 tools=1 tokens=10709
+[agent] Q 77    5.4s turns=2 tools=1 tokens=10408
+[agent] Q 78    4.2s turns=2 tools=1 tokens=9223
+[agent] Q 79    5.4s turns=2 tools=1 tokens=12173
+[agent] Q 80    4.9s turns=2 tools=1 tokens=11517
+[agent] Q 81    5.4s turns=2 tools=1 tokens=11778
+[agent] Q 82    9.8s turns=3 tools=2 tokens=19071
+[agent] Q 83    6.2s turns=2 tools=1 tokens=9823
+[agent] Q 84    5.4s turns=2 tools=1 tokens=11239
+[agent] Q 85    5.1s turns=2 tools=1 tokens=13315
+[agent] Q 86    4.8s turns=2 tools=1 tokens=10668
+[agent] Q 87    4.9s turns=2 tools=1 tokens=12906
+[agent] Q 88    5.7s turns=2 tools=1 tokens=15613
+[agent] Q 89    4.5s turns=2 tools=1 tokens=10184
+[agent] Q 90    4.5s turns=2 tools=1 tokens=9905
+[agent] Q 91    4.4s turns=2 tools=1 tokens=8920
+[agent] Q 92    4.7s turns=2 tools=1 tokens=8635
+[agent] Q 93    4.4s turns=2 tools=1 tokens=13171
+[agent] Q 94    5.6s turns=2 tools=1 tokens=11463
+[agent] Q 95    5.7s turns=2 tools=1 tokens=11286
+[agent] Q 96    4.7s turns=2 tools=1 tokens=7887
+[agent] Q 97    5.0s turns=2 tools=1 tokens=10407
+[agent] Q 98    4.4s turns=2 tools=1 tokens=10311
+[agent] Q 99    7.2s turns=2 tools=1 tokens=15666
+[agent] Q100    4.7s turns=2 tools=1 tokens=9812
+[agent] Q101    5.1s turns=2 tools=1 tokens=10307
+[agent] Q102    7.1s turns=3 tools=2 tokens=16720
+[agent] Q103    5.4s turns=2 tools=1 tokens=7798
+[agent] Q104    5.7s turns=2 tools=1 tokens=9333
+[agent] Q105    5.0s turns=2 tools=1 tokens=15914
+[agent] Q106    6.3s turns=2 tools=1 tokens=14492
+[agent] Q107    5.5s turns=2 tools=1 tokens=14235
+[agent] Q108    5.5s turns=3 tools=2 tokens=17010
+[agent] Q109    5.8s turns=2 tools=1 tokens=11309
+[agent] Q110    4.6s turns=2 tools=1 tokens=8930
+[agent] Q111    6.5s turns=2 tools=2 tokens=15024
+[agent] Q112    5.5s turns=2 tools=1 tokens=10500
+[agent] Q113    9.5s turns=5 tools=3 tokens=19826
+[agent] Q114    5.1s turns=2 tools=2 tokens=8108
+[agent] Q115    3.2s turns=2 tools=1 tokens=8145
+[agent] Q116    5.7s turns=2 tools=3 tokens=10526
+[agent] Q117    4.1s turns=2 tools=2 tokens=8976
+[agent] Q118    7.1s turns=4 tools=3 tokens=18919
+[agent] Q119    5.6s turns=2 tools=1 tokens=10815
+[agent] Q120   10.9s turns=4 tools=4 tokens=29375
+[agent] Q121    3.7s turns=2 tools=1 tokens=8148
+[agent] Q122   11.8s turns=5 tools=5 tokens=41421
+[agent] Q123    6.4s turns=3 tools=2 tokens=17657
+[agent] Q124    6.6s turns=3 tools=2 tokens=11778
+[agent] Q125    5.2s turns=2 tools=2 tokens=12751
+[agent] Q126    6.1s turns=2 tools=2 tokens=12915
+[agent] Q127    2.1s turns=2 tools=1 tokens=6396
+[agent] Q128   10.7s turns=3 tools=2 tokens=13089
+[agent] Q129    3.6s turns=2 tools=1 tokens=9323
+[agent] Q130    4.2s turns=2 tools=2 tokens=8353
+[agent] Q131    8.2s turns=4 tools=2 tokens=20532
+[agent] Q132    9.8s turns=3 tools=2 tokens=19712
+[agent] Q133    5.6s turns=2 tools=1 tokens=11131
+[agent] Q134    6.5s turns=2 tools=1 tokens=12617
+[agent] Q135    5.8s turns=2 tools=1 tokens=11375
+[agent] Q136    7.2s turns=2 tools=1 tokens=12598
+[agent] Q137    5.9s turns=2 tools=1 tokens=10118
+[agent] Q138    8.3s turns=2 tools=1 tokens=13792
+[agent] Q139    5.7s turns=2 tools=1 tokens=11997
+[agent] Q140    5.2s turns=2 tools=1 tokens=12838
+[agent] Q141   13.4s turns=5 tools=3 tokens=43167
+[agent] Q142    5.3s turns=2 tools=1 tokens=12965
+[agent] Q143    5.2s turns=2 tools=1 tokens=13585
+[agent] Q144    8.6s turns=3 tools=2 tokens=21347
+[agent] Q145    4.9s turns=2 tools=1 tokens=10142
+[agent] Q146    6.5s turns=2 tools=1 tokens=12279
+[agent] Q147    8.7s turns=2 tools=1 tokens=23594
+[agent] Q148    7.9s turns=2 tools=1 tokens=14827
+[agent] Q149    9.5s turns=3 tools=2 tokens=18517
+[agent] Q150    8.5s turns=3 tools=2 tokens=19091
+[agent] Q151    5.3s turns=2 tools=1 tokens=12763
+[agent] Q152    5.8s turns=2 tools=1 tokens=10835
+[agent] Q153   12.9s turns=3 tools=2 tokens=27328
+[agent] Q154    9.6s turns=3 tools=2 tokens=21027
+[agent] Q155    4.5s turns=2 tools=1 tokens=8736
+[agent] Q156   10.1s turns=3 tools=2 tokens=17962
+[agent] Q157    5.1s turns=2 tools=1 tokens=10742
+[agent] Q158    6.1s turns=2 tools=1 tokens=10445
+[agent] Q159    4.7s turns=2 tools=1 tokens=10571
+[agent] Q160    4.8s turns=2 tools=1 tokens=11106
+[agent] Q161    5.6s turns=2 tools=1 tokens=11769
+[agent] Q162    4.9s turns=2 tools=1 tokens=13267
+[agent] Q163    8.2s turns=2 tools=1 tokens=12457
+[agent] Q164    6.0s turns=2 tools=1 tokens=10411
+[agent] Q165    4.8s turns=2 tools=1 tokens=12663
+[agent] Q166    7.3s turns=3 tools=2 tokens=17727
+[agent] Q167    5.5s turns=2 tools=1 tokens=12257
+[agent] Q168    9.2s turns=3 tools=2 tokens=19590
+[agent] Q169    5.3s turns=2 tools=1 tokens=9979
+[agent] Q170    8.6s turns=3 tools=2 tokens=22879
+[agent] Q171    5.1s turns=2 tools=1 tokens=12374
+[agent] Q172    5.5s turns=2 tools=1 tokens=11327
+[agent] Q173   11.5s turns=3 tools=2 tokens=21695
+[agent] Q174    6.1s turns=2 tools=1 tokens=10837
+[agent] Q175    5.3s turns=2 tools=1 tokens=9665
+[agent] Q176    4.8s turns=2 tools=1 tokens=8629
+[agent] Q177    4.4s turns=2 tools=1 tokens=8562
+[agent] Q178    7.6s turns=3 tools=2 tokens=15915
+[agent] Q179    7.8s turns=3 tools=2 tokens=17550
+[agent] Q180    5.5s turns=2 tools=1 tokens=11461
+[agent] Q181    5.0s turns=2 tools=1 tokens=10136
+[agent] Q182    5.4s turns=2 tools=1 tokens=10778
+[agent] Q183    5.2s turns=2 tools=1 tokens=12519
+[agent] Q184    5.4s turns=2 tools=1 tokens=10811
+[agent] Q185    4.4s turns=2 tools=1 tokens=9282
+[agent] Q186    8.2s turns=3 tools=2 tokens=17629
+[agent] Q187    5.1s turns=2 tools=1 tokens=10428
+[agent] Q188    5.7s turns=2 tools=1 tokens=11980
+[agent] Q189    7.4s turns=2 tools=2 tokens=23107
+[agent] Q190    4.9s turns=2 tools=1 tokens=10625
+[agent] Q191    5.7s turns=2 tools=1 tokens=13217
+[agent] Q192    5.5s turns=2 tools=1 tokens=9497
+[agent] Q193    7.4s turns=2 tools=1 tokens=12749
+[agent] Q194    5.0s turns=2 tools=1 tokens=8982
+[agent] Q195    5.9s turns=2 tools=1 tokens=13416
+[agent] Q196    8.4s turns=3 tools=2 tokens=17872
+[agent] Q197    5.8s turns=2 tools=1 tokens=10143
+[agent] Q198    7.6s turns=3 tools=2 tokens=14982
+[agent] Q199    4.5s turns=2 tools=1 tokens=11339
+[agent] Q200    4.7s turns=2 tools=1 tokens=11087
+[agent] Q201    6.2s turns=2 tools=1 tokens=11503
+[agent] Q202    8.2s turns=3 tools=2 tokens=27227
+[agent] Q203   10.7s turns=5 tools=3 tokens=50939
+[agent] Q204    2.5s turns=2 tools=1 tokens=8854
+[agent] Q205    6.2s turns=2 tools=1 tokens=14265
+[agent] Q206    7.1s turns=3 tools=2 tokens=18416
+[agent] Q207    8.5s turns=3 tools=2 tokens=16767
+[agent] Q208    5.0s turns=2 tools=1 tokens=10445
+[agent] Q209    2.4s turns=2 tools=1 tokens=7522
+[agent] Q210    2.3s turns=2 tools=1 tokens=7214
+[baseline] Q  3    2.2s turns=1 tools=0 tokens=312
+[baseline] Q  4    2.5s turns=1 tools=0 tokens=375
+[baseline] Q  5    2.9s turns=1 tools=0 tokens=406
+[baseline] Q  6    3.4s turns=1 tools=0 tokens=452
+[baseline] Q  7    2.6s turns=1 tools=0 tokens=355
+[baseline] Q  8    2.7s turns=1 tools=0 tokens=379
+[baseline] Q  9    2.2s turns=1 tools=0 tokens=302
+[baseline] Q 10    2.1s turns=1 tools=0 tokens=234
+[baseline] Q 11    3.4s turns=1 tools=0 tokens=525
+[baseline] Q 12    3.4s turns=1 tools=0 tokens=509
+[baseline] Q 13    2.2s turns=1 tools=0 tokens=287
+[baseline] Q 14    2.8s turns=1 tools=0 tokens=372
+[baseline] Q 15    3.2s turns=1 tools=0 tokens=498
+[baseline] Q 16    2.3s turns=1 tools=0 tokens=302
+[baseline] Q 17    2.3s turns=1 tools=0 tokens=315
+[baseline] Q 18    2.9s turns=1 tools=0 tokens=426
+[baseline] Q 19    2.3s turns=1 tools=0 tokens=327
+[baseline] Q 20    2.5s turns=1 tools=0 tokens=397
+[baseline] Q 21    2.6s turns=1 tools=0 tokens=385
+[baseline] Q 22    3.2s turns=1 tools=0 tokens=509
+[baseline] Q 23    2.6s turns=1 tools=0 tokens=413
+[baseline] Q 24    1.8s turns=1 tools=0 tokens=266
+[baseline] Q 25    2.5s turns=1 tools=0 tokens=370
+[baseline] Q 26    2.7s turns=1 tools=0 tokens=454
+[baseline] Q 27    2.1s turns=1 tools=0 tokens=299
+[baseline] Q 28    3.9s turns=1 tools=0 tokens=592
+[baseline] Q 29    4.5s turns=1 tools=0 tokens=664
+[baseline] Q 30    3.4s turns=1 tools=0 tokens=494
+[baseline] Q 31    2.4s turns=1 tools=0 tokens=391
+[baseline] Q 32    3.8s turns=1 tools=0 tokens=553
+[baseline] Q 33    2.8s turns=1 tools=0 tokens=447
+[baseline] Q 34    4.2s turns=1 tools=0 tokens=697
+[baseline] Q 35    2.6s turns=1 tools=0 tokens=385
+[baseline] Q 36    3.0s turns=1 tools=0 tokens=469
+[baseline] Q 37    4.1s turns=1 tools=0 tokens=658
+[baseline] Q 38    5.4s turns=1 tools=0 tokens=796
+[baseline] Q 39    2.4s turns=1 tools=0 tokens=351
+[baseline] Q 40    4.3s turns=1 tools=0 tokens=654
+[baseline] Q 41    3.3s turns=1 tools=0 tokens=502
+[baseline] Q 42    3.3s turns=1 tools=0 tokens=514
+[baseline] Q 43    2.0s turns=1 tools=0 tokens=297
+[baseline] Q 44    5.0s turns=1 tools=0 tokens=753
+[baseline] Q 45    2.5s turns=1 tools=0 tokens=347
+[baseline] Q 46    6.5s turns=1 tools=0 tokens=947
+[baseline] Q 47    2.1s turns=1 tools=0 tokens=308
+[baseline] Q 48    3.8s turns=1 tools=0 tokens=589
+[baseline] Q 49    2.4s turns=1 tools=0 tokens=358
+[baseline] Q 50    2.9s turns=1 tools=0 tokens=359
+[baseline] Q 51    3.7s turns=1 tools=0 tokens=556
+[baseline] Q 52    2.4s turns=1 tools=0 tokens=349
+[baseline] Q 53    5.2s turns=1 tools=0 tokens=724
+[baseline] Q 54    2.3s turns=1 tools=0 tokens=305
+[baseline] Q 55    2.7s turns=1 tools=0 tokens=417
+[baseline] Q 56    2.5s turns=1 tools=0 tokens=372
+[baseline] Q 57    2.9s turns=1 tools=0 tokens=387
+[baseline] Q 58    2.6s turns=1 tools=0 tokens=354
+[baseline] Q 59    3.6s turns=1 tools=0 tokens=572
+[baseline] Q 60    2.6s turns=1 tools=0 tokens=406
+[baseline] Q 61    2.8s turns=1 tools=0 tokens=410
+[baseline] Q 62    2.8s turns=1 tools=0 tokens=410
+[baseline] Q 63    2.7s turns=1 tools=0 tokens=419
+[baseline] Q 64    2.0s turns=1 tools=0 tokens=276
+[baseline] Q 65    3.3s turns=1 tools=0 tokens=517
+[baseline] Q 66    2.5s turns=1 tools=0 tokens=372
+[baseline] Q 67    4.0s turns=1 tools=0 tokens=600
+[baseline] Q 68    2.7s turns=1 tools=0 tokens=410
+[baseline] Q 69    3.4s turns=1 tools=0 tokens=535
+[baseline] Q 70    1.6s turns=1 tools=0 tokens=200
+[baseline] Q 71    2.2s turns=1 tools=0 tokens=281
+[baseline] Q 72    4.3s turns=1 tools=0 tokens=681
+[baseline] Q 73    2.2s turns=1 tools=0 tokens=312
+[baseline] Q 74    2.7s turns=1 tools=0 tokens=412
+[baseline] Q 75    2.9s turns=1 tools=0 tokens=440
+[baseline] Q 76    1.4s turns=1 tools=0 tokens=234
+[baseline] Q 77    1.4s turns=1 tools=0 tokens=195
+[baseline] Q 78    1.6s turns=1 tools=0 tokens=182
+[baseline] Q 79    2.1s turns=1 tools=0 tokens=296
+[baseline] Q 80    1.7s turns=1 tools=0 tokens=217
+[baseline] Q 81    2.7s turns=1 tools=0 tokens=385
+[baseline] Q 82    2.9s turns=1 tools=0 tokens=420
+[baseline] Q 83    2.7s turns=1 tools=0 tokens=319
+[baseline] Q 84    2.5s turns=1 tools=0 tokens=344
+[baseline] Q 85    3.2s turns=1 tools=0 tokens=505
+[baseline] Q 86    2.5s turns=1 tools=0 tokens=357
+[baseline] Q 87    2.8s turns=1 tools=0 tokens=402
+[baseline] Q 88    1.9s turns=1 tools=0 tokens=277
+[baseline] Q 89    2.2s turns=1 tools=0 tokens=309
+[baseline] Q 90    1.8s turns=1 tools=0 tokens=250
+[baseline] Q 91    2.2s turns=1 tools=0 tokens=289
+[baseline] Q 92    2.3s turns=1 tools=0 tokens=333
+[baseline] Q 93    2.0s turns=1 tools=0 tokens=299
+[baseline] Q 94    2.5s turns=1 tools=0 tokens=403
+[baseline] Q 95    2.3s turns=1 tools=0 tokens=325
+[baseline] Q 96    1.5s turns=1 tools=0 tokens=205
+[baseline] Q 97    3.1s turns=1 tools=0 tokens=457
+[baseline] Q 98    2.0s turns=1 tools=0 tokens=300
+[baseline] Q 99    3.1s turns=1 tools=0 tokens=468
+[baseline] Q100    1.7s turns=1 tools=0 tokens=259
+[baseline] Q101    1.9s turns=1 tools=0 tokens=248
+[baseline] Q102    2.3s turns=1 tools=0 tokens=348
+[baseline] Q103    1.6s turns=1 tools=0 tokens=221
+[baseline] Q104    2.8s turns=1 tools=0 tokens=445
+[baseline] Q105    2.9s turns=1 tools=0 tokens=398
+[baseline] Q106    2.8s turns=1 tools=0 tokens=452
+[baseline] Q107    2.9s turns=1 tools=0 tokens=433
+[baseline] Q108    1.6s turns=1 tools=0 tokens=230
+[baseline] Q109    2.4s turns=1 tools=0 tokens=337
+[baseline] Q110    2.2s turns=1 tools=0 tokens=310
+[baseline] Q111    2.9s turns=1 tools=0 tokens=410
+[baseline] Q112    1.5s turns=1 tools=0 tokens=200
+[baseline] Q113    1.8s turns=1 tools=0 tokens=204
+[baseline] Q114    1.9s turns=1 tools=0 tokens=207
+[baseline] Q115    2.1s turns=1 tools=0 tokens=241
+[baseline] Q116    3.4s turns=1 tools=0 tokens=396
+[baseline] Q117    1.5s turns=1 tools=0 tokens=167
+[baseline] Q118    1.5s turns=1 tools=0 tokens=199
+[baseline] Q119    2.8s turns=1 tools=0 tokens=384
+[baseline] Q120    3.3s turns=1 tools=0 tokens=436
+[baseline] Q121    0.7s turns=1 tools=0 tokens=75
+[baseline] Q122    2.8s turns=1 tools=0 tokens=415
+[baseline] Q123    1.7s turns=1 tools=0 tokens=211
+[baseline] Q124    2.3s turns=1 tools=0 tokens=316
+[baseline] Q125    2.3s turns=1 tools=0 tokens=327
+[baseline] Q126    1.9s turns=1 tools=0 tokens=257
+[baseline] Q127    1.2s turns=1 tools=0 tokens=165
+[baseline] Q128    2.1s turns=1 tools=0 tokens=292
+[baseline] Q129    1.5s turns=1 tools=0 tokens=179
+[baseline] Q130    1.9s turns=1 tools=0 tokens=251
+[baseline] Q131    2.5s turns=1 tools=0 tokens=365
+[baseline] Q132    4.3s turns=1 tools=0 tokens=627
+[baseline] Q133    3.0s turns=1 tools=0 tokens=424
+[baseline] Q134    4.0s turns=1 tools=0 tokens=594
+[baseline] Q135    3.1s turns=1 tools=0 tokens=431
+[baseline] Q136    4.2s turns=1 tools=0 tokens=616
+[baseline] Q137    2.5s turns=1 tools=0 tokens=388
+[baseline] Q138    4.5s turns=1 tools=0 tokens=614
+[baseline] Q139    2.4s turns=1 tools=0 tokens=378
+[baseline] Q140    2.6s turns=1 tools=0 tokens=338
+[baseline] Q141    2.1s turns=1 tools=0 tokens=306
+[baseline] Q142    2.2s turns=1 tools=0 tokens=342
+[baseline] Q143    2.2s turns=1 tools=0 tokens=257
+[baseline] Q144    3.1s turns=1 tools=0 tokens=429
+[baseline] Q145    3.5s turns=1 tools=0 tokens=496
+[baseline] Q146    3.0s turns=1 tools=0 tokens=453
+[baseline] Q147    3.1s turns=1 tools=0 tokens=463
+[baseline] Q148    4.8s turns=1 tools=0 tokens=889
+[baseline] Q149    3.0s turns=1 tools=0 tokens=437
+[baseline] Q150    2.7s turns=1 tools=0 tokens=363
+[baseline] Q151    2.2s turns=1 tools=0 tokens=306
+[baseline] Q152    2.1s turns=1 tools=0 tokens=280
+[baseline] Q153    4.2s turns=1 tools=0 tokens=640
+[baseline] Q154    3.6s turns=1 tools=0 tokens=549
+[baseline] Q155    2.4s turns=1 tools=0 tokens=292
+[baseline] Q156    4.7s turns=1 tools=0 tokens=739
+[baseline] Q157    2.7s turns=1 tools=0 tokens=404
+[baseline] Q158    3.2s turns=1 tools=0 tokens=475
+[baseline] Q159    2.7s turns=1 tools=0 tokens=382
+[baseline] Q160    3.6s turns=1 tools=0 tokens=532
+[baseline] Q161    4.0s turns=1 tools=0 tokens=645
+[baseline] Q162    2.5s turns=1 tools=0 tokens=354
+[baseline] Q163    3.5s turns=1 tools=0 tokens=509
+[baseline] Q164    2.3s turns=1 tools=0 tokens=357
+[baseline] Q165    2.5s turns=1 tools=0 tokens=384
+[baseline] Q166    1.7s turns=1 tools=0 tokens=273
+[baseline] Q167    1.9s turns=1 tools=0 tokens=286
+[baseline] Q168    3.6s turns=1 tools=0 tokens=551
+[baseline] Q169    2.7s turns=1 tools=0 tokens=390
+[baseline] Q170    3.5s turns=1 tools=0 tokens=554
+[baseline] Q171    3.4s turns=1 tools=0 tokens=530
+[baseline] Q172    3.2s turns=1 tools=0 tokens=492
+[baseline] Q173    3.0s turns=1 tools=0 tokens=454
+[baseline] Q174    1.9s turns=1 tools=0 tokens=317
+[baseline] Q175    2.2s turns=1 tools=0 tokens=290
+[baseline] Q176    2.0s turns=1 tools=0 tokens=292
+[baseline] Q177    1.7s turns=1 tools=0 tokens=236
+[baseline] Q178    3.0s turns=1 tools=0 tokens=462
+[baseline] Q179    4.8s turns=1 tools=0 tokens=729
+[baseline] Q180    2.4s turns=1 tools=0 tokens=316
+[baseline] Q181    2.4s turns=1 tools=0 tokens=321
+[baseline] Q182    2.7s turns=1 tools=0 tokens=412
+[baseline] Q183    2.3s turns=1 tools=0 tokens=305
+[baseline] Q184    2.0s turns=1 tools=0 tokens=317
+[baseline] Q185    2.2s turns=1 tools=0 tokens=300
+[baseline] Q186    3.1s turns=1 tools=0 tokens=451
+[baseline] Q187    2.7s turns=1 tools=0 tokens=391
+[baseline] Q188    2.2s turns=1 tools=0 tokens=310
+[baseline] Q189    2.6s turns=1 tools=0 tokens=425
+[baseline] Q190    1.8s turns=1 tools=0 tokens=249
+[baseline] Q191    2.7s turns=1 tools=0 tokens=380
+[baseline] Q192    3.0s turns=1 tools=0 tokens=421
+[baseline] Q193    3.3s turns=1 tools=0 tokens=459
+[baseline] Q194    1.8s turns=1 tools=0 tokens=243
+[baseline] Q195    3.0s turns=1 tools=0 tokens=459
+[baseline] Q196    3.0s turns=1 tools=0 tokens=481
+[baseline] Q197    3.0s turns=1 tools=0 tokens=410
+[baseline] Q198    3.8s turns=1 tools=0 tokens=545
+[baseline] Q199    2.0s turns=1 tools=0 tokens=271
+[baseline] Q200    2.4s turns=1 tools=0 tokens=296
+[baseline] Q201    1.6s turns=1 tools=0 tokens=185
+[baseline] Q202    3.0s turns=1 tools=0 tokens=427
+[baseline] Q203    3.0s turns=1 tools=0 tokens=443
+[baseline] Q204    3.6s turns=1 tools=0 tokens=587
+[baseline] Q205    2.6s turns=1 tools=0 tokens=406
+[baseline] Q206    2.8s turns=1 tools=0 tokens=445
+[baseline] Q207    4.0s turns=1 tools=0 tokens=673
+[baseline] Q208    3.4s turns=1 tools=0 tokens=505
+[baseline] Q209    2.3s turns=1 tools=0 tokens=345
+[baseline] Q210    1.7s turns=1 tools=0 tokens=199

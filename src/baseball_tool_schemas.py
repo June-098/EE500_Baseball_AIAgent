@@ -3,10 +3,13 @@ get_player_metrics = {
     "description": (
         "Look up a named MLB batter in the Baseball Savant CSV. Return Hard-Hit%, "
         "Barrel% per batted-ball event, Adjusted EV in mph, K%, LA Sweet-Spot%, "
-        "Whiff%, and plate appearances. Include the player ID, season, export "
-        "provenance, evidence ID, and same-season cohort benchmarks for available "
-        "metrics. Use null for missing values. Report an ambiguous match with "
-        "candidates. Report a plate-appearance shortfall only when verified."
+        "Whiff%, home runs, home runs per plate appearance, and plate appearances. "
+        "Include the player ID, season, export provenance, evidence ID, and "
+        "same-season cohort benchmarks (rank, percentile, quartile band, and cohort "
+        "median) for available metrics. Use home runs and HR per PA to check a "
+        "question's premise before interpreting contact quality. Use null for "
+        "missing values. Report an ambiguous match with candidates. Report a "
+        "plate-appearance shortfall only when verified."
     ),
     "input_schema": {
         "type": "object",
@@ -169,8 +172,8 @@ rag_retrieval = {
                 "type": "integer",
                 "minimum": 1,
                 "maximum": 10,
-                "default": 5,
-                "description": "Maximum number of passages to return. Omit for up to five.",
+                "default": 8,
+                "description": "Maximum number of passages to return. Omit for up to eight.",
             },
         },
         "required": ["query"],
@@ -191,7 +194,7 @@ validate_response = {
         "properties": {
             "draft_answer": {
                 "type": "object",
-                "description": "Draft response payload, with evidence IDs on source-dependent claims.",
+                "description": "Draft response payload in answer_schema, with evidence IDs on source-dependent claims.",
             },
             "evidence_ids": {
                 "type": "array",
@@ -242,4 +245,83 @@ get_bat_tracking_metrics = {
         "required": ["player_name"],
         "additionalProperties": False,
     },
+}
+
+# --------------------------------------------------------------------------
+# Application answer schema
+# --------------------------------------------------------------------------
+# The agent's final answer is a JSON object in this shape. validate_response
+# checks drafts against it, and app.py renders it as markdown. The schema is
+# kept within OpenAI strict-mode limits (every property required, no
+# additionalProperties, nullable via a "null" type); non-empty text is
+# enforced by validate_response instead of minLength.
+_EVIDENCE_IDS = {
+    "type": "array",
+    "items": {"type": "string"},
+    "description": "Evidence IDs returned by tools in this request that support this item.",
+}
+
+answer_schema = {
+    "type": "object",
+    "properties": {
+        "answer_type": {
+            "type": "string",
+            "enum": ["answer", "clarifying_question", "insufficient_evidence", "refusal"],
+            "description": (
+                "answer: grounded coaching or stats answer. clarifying_question: you need one "
+                "detail before searching. insufficient_evidence: the tools do not cover it. "
+                "refusal: off-topic or unsafe request."
+            ),
+        },
+        "summary": {
+            "type": "string",
+            "description": "One or two plain sentences that lead the answer. No facts that are not also in claims.",
+        },
+        "claims": {
+            "type": "array",
+            "description": "Each factual or coaching statement, one idea per item, with its evidence IDs.",
+            "items": {
+                "type": "object",
+                "properties": {"text": {"type": "string"}, "evidence_ids": _EVIDENCE_IDS},
+                "required": ["text", "evidence_ids"],
+                "additionalProperties": False,
+            },
+        },
+        "drills": {
+            "type": "array",
+            "description": "Drills recommended, taken from retrieved passages.",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "name": {"type": "string"},
+                    "steps": {"type": "array", "items": {"type": "string"}},
+                    "equipment": {"type": "array", "items": {"type": "string"}},
+                    "safety_notes": {"type": "array", "items": {"type": "string"}},
+                    "video_url": {
+                        "type": ["string", "null"],
+                        "description": "url_at_time from the same result as this drill, or null.",
+                    },
+                    "evidence_ids": _EVIDENCE_IDS,
+                },
+                "required": ["name", "steps", "equipment", "safety_notes", "video_url", "evidence_ids"],
+                "additionalProperties": False,
+            },
+        },
+        "follow_up": {
+            "type": ["string", "null"],
+            "description": "A question back to the user (required for clarifying_question), or null.",
+        },
+    },
+    "required": ["answer_type", "summary", "claims", "drills", "follow_up"],
+    "additionalProperties": False,
+}
+
+submit_answer = {
+    "name": "submit_answer",
+    "description": (
+        "Submit your final answer as JSON in the application's answer schema. It is "
+        "validated against the evidence from this request; if issues come back, fix "
+        "them and submit again."
+    ),
+    "input_schema": answer_schema,
 }

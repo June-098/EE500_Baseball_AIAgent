@@ -1,0 +1,100 @@
+[agent run2] Q 1   31.0s turns=2 tools=1 tokens=9794
+[agent run2] Q 2   14.7s turns=2 tools=1 tokens=9612
+[agent run2] Q 3   45.8s turns=3 tools=2 tokens=24320
+[agent run2] Q 4   15.7s turns=2 tools=1 tokens=7646
+[agent run2] Q 5   33.8s turns=2 tools=1 tokens=11176
+[agent run2] Q 6   32.9s turns=2 tools=1 tokens=11505
+[agent run2] Q 7  172.2s turns=4 tools=2 tokens=40675
+[agent run2] Q 8   30.5s turns=2 tools=1 tokens=11619
+[agent run2] Q 9   32.6s turns=2 tools=1 tokens=10568
+[agent run2] Q10   33.2s turns=2 tools=1 tokens=10345
+[agent run2] Q11   61.5s turns=2 tools=1 tokens=12727
+[agent run2] Q12   58.9s turns=3 tools=2 tokens=16178
+[agent run2] Q13   45.0s turns=2 tools=1 tokens=10486
+[agent run2] Q14   44.2s turns=4 tools=2 tokens=27022
+[agent run2] Q15   42.8s turns=3 tools=2 tokens=23167
+[agent run2] Q16   22.1s turns=2 tools=1 tokens=11389
+[agent run2] Q17   23.3s turns=2 tools=1 tokens=10538
+[agent run2] Q18   12.6s turns=2 tools=1 tokens=8898
+[agent run2] Q19   16.4s turns=2 tools=1 tokens=14789
+[agent run2] Q20   22.5s turns=3 tools=2 tokens=21914
+[agent run2] Q21   24.4s turns=3 tools=2 tokens=19749
+[agent run2] Q22    8.2s turns=2 tools=1 tokens=12128
+[agent run2] Q23    7.5s turns=2 tools=1 tokens=11400
+[agent run2] Q24   11.1s turns=2 tools=1 tokens=10864
+[agent run2] Q25   23.6s turns=3 tools=2 tokens=17261
+[agent run2] Q26   19.6s turns=2 tools=1 tokens=14791
+[agent run2] Q27    8.7s turns=2 tools=1 tokens=14756
+[agent run2] Q28    9.1s turns=2 tools=1 tokens=12380
+[agent run2] Q29    9.8s turns=2 tools=1 tokens=17998
+[agent run2] Q30   13.2s turns=2 tools=1 tokens=12633
+[agent run2] Q31   26.6s turns=3 tools=2 tokens=20548
+[agent run2] Q32    6.0s turns=2 tools=1 tokens=11690
+[agent run2] Q33    5.9s turns=2 tools=1 tokens=13113
+[agent run2] Q34    5.8s turns=2 tools=1 tokens=16979
+[agent run2] Q35    9.0s turns=2 tools=1 tokens=17892
+[agent run2] Q36   12.1s turns=2 tools=1 tokens=12056
+[agent run2] Q37   14.3s turns=4 tools=4 tokens=30896
+[agent run2] Q38    6.4s turns=2 tools=3 tokens=13715
+[agent run2] Q39    6.9s turns=2 tools=1 tokens=9207
+[agent run2] Q40   12.8s turns=4 tools=3 tokens=27746
+[agent run2] Q41    5.4s turns=2 tools=2 tokens=11531
+[agent run2] Q42    4.8s turns=2 tools=1 tokens=7830
+[agent run2] Q43    5.8s turns=2 tools=2 tokens=11229
+[agent run2] Q44    8.8s turns=2 tools=1 tokens=9372
+[agent run2] Q45    7.6s turns=2 tools=1 tokens=12687
+[agent run2] Q46    8.7s turns=3 tools=2 tokens=17033
+[agent run2] Q47    8.7s turns=4 tools=3 tokens=17907
+[agent run2] Q48    9.1s turns=5 tools=4 tokens=32196
+[agent run2] Q49    4.0s turns=2 tools=1 tokens=9166
+[agent run2] Q50    5.3s turns=3 tools=2 tokens=8520
+[agent run3] Q 1    7.1s turns=2 tools=1 tokens=10676
+[agent run3] Q 2    5.2s turns=2 tools=1 tokens=8621
+[agent run3] Q 3    6.6s turns=2 tools=1 tokens=15795
+[agent run3] Q 4    5.3s turns=2 tools=1 tokens=8664
+[agent run3] Q 5    6.4s turns=2 tools=1 tokens=10987
+[agent run3] Q 6    6.6s turns=2 tools=1 tokens=11867
+[agent run3] Q 7    9.1s turns=2 tools=1 tokens=17600
+[agent run3] Q 8    9.1s turns=3 tools=2 tokens=18609
+[agent run3] Q 9    5.0s turns=2 tools=1 tokens=9101
+[agent run3] Q10    9.8s turns=3 tools=2 tokens=17553
+[agent run3] Q11    7.3s turns=2 tools=1 tokens=13385
+[agent run3] Q12    5.9s turns=2 tools=1 tokens=9720
+[agent run3] Q13    9.7s turns=2 tools=1 tokens=13981
+[agent run3] Q14    9.8s turns=3 tools=2 tokens=15540
+[agent run3] Q15    6.0s turns=2 tools=1 tokens=10136
+[agent run3] Q16    8.9s turns=2 tools=1 tokens=13365
+[agent run3] Q17    6.9s turns=2 tools=1 tokens=10840
+[agent run3] Q18    5.8s turns=2 tools=1 tokens=11559
+[agent run3] Q19    5.7s turns=2 tools=1 tokens=12794
+[agent run3] Q20    8.4s turns=3 tools=2 tokens=17163
+[agent run3] Q21   11.6s turns=3 tools=2 tokens=21620
+[agent run3] Q22    6.8s turns=2 tools=1 tokens=11386
+[agent run3] Q23    6.6s turns=2 tools=1 tokens=13915
+[agent run3] Q24    5.2s turns=2 tools=1 tokens=10694
+[agent run3] Q25    8.7s turns=3 tools=2 tokens=18966
+[agent run3] Q26    8.9s turns=2 tools=1 tokens=12212
+[agent run3] Q27   12.3s turns=3 tools=2 tokens=20703
+[agent run3] Q28    6.1s turns=2 tools=1 tokens=14774
+[agent run3] Q29    7.7s turns=2 tools=1 tokens=16663
+[agent run3] Q30    5.6s turns=2 tools=1 tokens=10863
+[agent run3] Q31    7.5s turns=2 tools=1 tokens=11941
+[agent run3] Q32    5.3s turns=2 tools=1 tokens=10861
+[agent run3] Q33    6.3s turns=2 tools=1 tokens=13558
+[agent run3] Q34    5.9s turns=2 tools=1 tokens=14485
+[agent run3] Q35   17.6s turns=3 tools=1 tokens=33671
+[agent run3] Q36    8.2s turns=2 tools=1 tokens=12648
+[agent run3] Q37   13.9s turns=5 tools=6 tokens=51389
+[agent run3] Q38    6.4s turns=3 tools=2 tokens=17267
+[agent run3] Q39    4.6s turns=2 tools=1 tokens=9147
+[agent run3] Q40    8.1s turns=3 tools=2 tokens=18926
+[agent run3] Q41    4.8s turns=2 tools=1 tokens=7569
+[agent run3] Q42    6.8s turns=3 tools=3 tokens=14645
+[agent run3] Q43    7.1s turns=2 tools=2 tokens=13415
+[agent run3] Q44    5.6s turns=2 tools=1 tokens=9628
+[agent run3] Q45    7.5s turns=3 tools=2 tokens=16001
+[agent run3] Q46    8.0s turns=3 tools=2 tokens=14816
+[agent run3] Q47    6.0s turns=3 tools=2 tokens=12409
+[agent run3] Q48    6.6s turns=3 tools=3 tokens=16588
+[agent run3] Q49    2.7s turns=2 tools=1 tokens=6645
+[agent run3] Q50    2.5s turns=2 tools=1 tokens=5415
